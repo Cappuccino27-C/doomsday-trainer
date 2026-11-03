@@ -1,0 +1,29 @@
+# Sistema operativo / Operating system
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.directory
+.Trash-*
+*~
+
+# Editores / Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+.*.sw?
+*.bak
+*.tmp
+.history/
+
+# Arquivo original / Original archive
+*.zip
